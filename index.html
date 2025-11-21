@@ -506,45 +506,45 @@
 
         <p class="copyright">© 2024 Jayesh Desale. All rights reserved.</p>
     </div>
-    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
-    <script>
-        AOS.init({
-            offset: 100,
-            duration: 1500,
-        });
+        <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+        <script>
+            AOS.init({
+                offset: 100,
+                duration: 1500,
+            });
 
-    </script>
+        </script>
 
-    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
-    <script>
-        (function () {
-            // NOTE: Keep in mind this key is for the other user's account. 
-            // Jayesh will need to replace this with his own EmailJS Public Key if he uses this contact form.
-            emailjs.init("37V4G-5gYxlo4jtQZ"); 
-        })();
+        <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+        <script>
+            (function () {
+                // NOTE: Keep in mind this key is for the other user's account. 
+                // Jayesh will need to replace this with his own EmailJS Public Key if he uses this contact form.
+                emailjs.init("sLbRsiFQ-u_26wIYm"); 
+            })();
 
-        document.getElementById('contact-form').addEventListener('submit', function (e) {
-            e.preventDefault();
-            
-            // NOTE: Keep in mind this Service ID and Template ID are for the other user's account.
-            // Jayesh will need to replace these with his own EmailJS details.
-            emailjs.sendForm('service_5cu5jot', 'template_rt14j8l', this)
-                .then(() => {
-                    document.getElementById('form-status').innerHTML =
-                        "<div class='alert alert-success'>✅ Your message has been sent successfully!</div>";
-                    this.reset();
-                }, (error) => {
-                    document.getElementById('form-status').innerHTML =
-                        "<div class='alert alert-danger'>❌ Failed to send. Please try again.</div>";
-                });
-        });
-    </script>
+            document.getElementById('contact-form').addEventListener('submit', function (e) {
+                e.preventDefault();
+                
+                // NOTE: Keep in mind this Service ID and Template ID are for the other user's account.
+                // Jayesh will need to replace these with his own EmailJS details.
+                emailjs.sendForm('service_2gxy065', 'template_p2gvp49', this)
+                    .then(() => {
+                        document.getElementById('form-status').innerHTML =
+                            "<div class='alert alert-success'>✅ Your message has been sent successfully!</div>";
+                        this.reset();
+                    }, (error) => {
+                        document.getElementById('form-status').innerHTML =
+                            "<div class='alert alert-danger'>❌ Failed to send. Please try again.</div>";
+                    });
+            });
+        </script>
 
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz"
-        crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz"
+            crossorigin="anonymous"></script>
 
-    <script src="https://platform.linkedin.com/badges/js/profile.js" async defer type="text/javascript"></script>
-</body>
-</html>
+        <script src="https://platform.linkedin.com/badges/js/profile.js" async defer type="text/javascript"></script>
+    </body>
+    </html>
